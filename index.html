@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Serif&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="main-content">
+    <header class="container header active" id="home">
+      <div class="header-content">
+        <div class="left-header">
+          <div class="h-shape"></div>
+          <div class="image">
+            <img src="./img/BLP.jpg" alt="" />
+          </div>
+        </div>
+        <div class="right-header">
+          <h1 class="name">
+            Hi, I'm <span>Constantin Coanda.</span>
+            Junior Full-Stack Developer.
+          </h1>
+          <p>
+            I build full-stack web apps with JavaScript, TypeScript, React,
+            Node.js and PostgreSQL, from a car marketplace with detailing
+            bookings and a garage booking system with Stripe payments to a
+            waiter-to-kitchen ordering app for restaurants.
+          </p>
+          <div class="btn-con">
+            <a href="cv/Constantin-Coanda-CV.pdf" class="main-btn">
+              <span class="btn-text">Download CV</span>
+              <span class="btn-icon"><i class="fas fa-download"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="container about" id="about">
+        <div class="main-title">
+          <h2>About <span>me</span></h2>
+        </div>
+        <div class="about-container">
+          <div class="left-about">
+            <h4>A bit about me</h4>
+            <p>
+              I'm a career changer who found my passion in building things for
+              the web. I hold a bachelor's degree in Animal Husbandry from the
+              University of Agronomic Sciences and Veterinary Medicine of
+              Bucharest, and I decided to move into tech.
+              <br /><br />
+              I completed a 12-week remote full-stack development bootcamp with
+              <a
+                href="https://wearecodenation.co.uk/"
+                target="_blank"
+                rel="noopener"
+                >Code Nation</a
+              >, where I gained hands-on experience with both front-end and
+              back-end technologies. <br /><br />
+              I'm determined and motivated to keep learning, and I'm now looking
+              for my first role as a junior developer.
+            </p>
+            <div class="btn-con">
+             <a href="cv/Constantin-Coanda-CV.pdf" class="main-btn">
+                <span class="btn-text">Download CV</span>
+                <span class="btn-icon"><i class="fas fa-download"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <h4 class="stat-title">My Skills</h4>
+          <div class="skills">
+            <div class="skill-group">
+              <h5>Frontend</h5>
+              <ul class="skill-tags">
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Tailwind</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h5>Backend</h5>
+              <ul class="skill-tags">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>REST APIs</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Prisma</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h5>Tools &amp; services</h5>
+              <ul class="skill-tags">
+                <li>Stripe</li>
+                <li>Firebase</li>
+                <li>Cloudinary</li>
+                <li>Brevo</li>
+                <li>Git</li>
+                <li>Vercel</li>
+                <li>Render</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h5>Testing(familiar)</h5>
+              <ul class="skill-tags">
+                <li>Cypress (end-to-end)</li>
+                <li>Vitest (unit)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container" id="portfolio">
+        <div class="main-title">
+          <h2>My <span>Portfolio</span><span class="bg-text">My Work</span></h2>
+        </div>
+        <p class="port-text">
+          Here are some of my projects where I implemented full-stack
+          functionality, from front-end interfaces to back-end APIs and
+          databases.
+        </p>
+        <div class="projects">
+          <!-- 01. ConstanTrader -->
+          <div class="section">
+            <div class="section-text-wrapper" data-number="01">
+              <div class="section-text-container">
+                <h2 class="section-tagline">Car marketplace &amp; valeting</h2>
+                <div class="section-title">ConstanTrader</div>
+                <p class="section-text">
+                  A car marketplace where users list and buy cars, with a
+                  detailing service: customers pick a package, choose a time in
+                  a live calendar and pay a deposit online, with free
+                  cancellation up to 24 hours before. Bookings are confirmed by
+                  email, and customers can get their upcoming bookings sent to
+                  their inbox.
+                </p>
+                <p class="section-tech">
+                  React · TypeScript · Express · PostgreSQL · Prisma · Stripe ·
+                  Cloudinary · Brevo
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://my-garage-livid.vercel.app/cars"
+                    target="_blank"
+                    rel="noopener"
+                    class="read-more-link"
+                    >Live site
+                    <svg
+                      viewBox="0 0 16 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M16 16L14.59 14.59L9 20.17V0H7V20.17L1.42 14.58L0 16L8 24L16 16Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <img
+              src="img/trader.jpg"
+              alt="ConstanTrader car marketplace"
+              class="section-img"
+            />
+          </div>
+
+          <!-- 02. Constantin's Oils -->
+          <div class="section section-reversed-order">
+            <img
+              src="img/oil.jpg"
+              alt="Constantin's Oils home page"
+              class="section-img"
+            />
+            <div class="section-text-wrapper" data-number="02">
+              <div class="section-text-container">
+                <h2 class="section-tagline">Garage shop &amp; bookings</h2>
+                <div class="section-title">Constantin's Oils</div>
+                <p class="section-text">
+                  I started from the idea of an online oil shop where customers
+                  can also book an oil change at the same garage. They buy oil
+                  through a shopping cart, book a service, pay a non-refundable
+                  deposit with Stripe and receive a confirmation email, while
+                  the owner manages bookings, refunds and orders from an admin
+                  dashboard.
+                </p>
+                <p class="section-tech">
+                  JavaScript · TypeScript · Express (REST API) · PostgreSQL ·
+                  Prisma · Stripe · Firebase · Brevo
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://client-bh9b.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="read-more-link"
+                    >Live site
+                    <svg
+                      viewBox="0 0 16 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M16 16L14.59 14.59L9 20.17V0H7V20.17L1.42 14.58L0 16L8 24L16 16Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/Constantiiin/Oil-Shop"
+                    target="_blank"
+                    rel="noopener"
+                    class="read-more-link"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- 03. Restaurant -->
+          <div class="section">
+            <div class="section-text-wrapper" data-number="03">
+              <div class="section-text-container">
+                <h2 class="section-tagline">Waiter to kitchen orders</h2>
+                <div class="section-title">Restaurant</div>
+                <p class="section-text">
+                  Built to speed up restaurant service: orders move through New,
+                  Kitchen and Ready lanes with drag and drop or the red and
+                  green buttons, and each screen (waiter, kitchen, customers)
+                  updates instantly in another tab. Customers never have to sign
+                  up or share personal data.
+                </p>
+                <p class="section-tech">
+                  Vanilla JavaScript (ES modules) · HTML · CSS · Vite ·
+                  localStorage · Custom drag and drop
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://my-restaurant-ivory-five.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="read-more-link"
+                    >Live site
+                    <svg
+                      viewBox="0 0 16 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M16 16L14.59 14.59L9 20.17V0H7V20.17L1.42 14.58L0 16L8 24L16 16Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <img
+              src="img/restaurant.jpg"
+              alt="Restaurant website"
+              class="section-img"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="controls">
+      <div class="control active-btn" data-id="home">
+        <i class="fas fa-home"></i>
+      </div>
+      <div class="control" data-id="about">
+        <i class="fas fa-user"></i>
+      </div>
+      <div class="control" data-id="portfolio">
+        <i class="fas fa-briefcase"></i>
+      </div>
+    </div>
+    <div class="theme-btn">
+      <i class="fas fa-adjust"></i>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
