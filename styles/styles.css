@@ -1138,3 +1138,63 @@ section {
     animation: none;
   }
 }
+
+/* ===== Telefon și tabletă: totul pe mijloc, fără margini în plus ===== */
+@media (max-width: 970px) {
+  .header-content .right-header p {
+    text-align: center;
+  }
+
+  .header-content .right-header .btn-con {
+    align-self: center;
+  }
+}
+
+@media (max-width: 800px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .about-container .left-about {
+    text-align: center;
+  }
+
+  .about-container .left-about .btn-con {
+    justify-content: center;
+  }
+
+  .skill-group h5 {
+    text-align: center;
+  }
+
+  .skill-tags {
+    justify-content: center;
+  }
+
+  .projects .section-text-container {
+    margin-inline-start: 0;
+    align-items: center;
+    text-align: center;
+  }
+
+  .projects .section-tagline {
+    justify-content: center;
+  }
+
+  .projects .project-links {
+    justify-content: center;
+  }
+
+  .projects .section-text-wrapper::before,
+  .projects .section-reversed-order .section-text-wrapper::before {
+    left: 50%;
+    right: auto;
+    translate: -50% 0;
+    font-size: 6rem;
+  }
+
+  .projects .section-img {
+    align-self: center;
+  }
+}
